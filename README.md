@@ -1,12 +1,13 @@
-<h1 align="center">Hey, I'm Dadlic Assogba 👋</h1>
+<h1 align="center">Hey, I'm Dadou Dadlic Assogba 👋</h1>
 
 <p align="center">
-  <b>Étudiant en Informatique — Toulouse, France</b><br/>
-  Je construis des projets concrets : du web full-stack à la data, de l'automatisation en passant par l'IA et la sécurité.
+  <b>Développeur IA &amp; Data · Toulouse, France</b><br/>
+  Je construis des projets concrets : LLM, data et automatisation, du prototype à la mise en production.<br/>
+  <b>Je recherche une alternance en ingénierie IA pour 2027.</b>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/TON-PSEUDO-LINKEDIN">
+  <a href="https://www.linkedin.com/in/dadou-dadlic-assogba">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://dadouassogba.com/">
