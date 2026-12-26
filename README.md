@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I'm Dadou Dadlic Assogba 👋</h1>
 
 <p align="center">
-  <b>Développeur IA &amp; Data · Toulouse, France</b><br/>
+  <b>Expert IA &amp; Data · Toulouse, France</b><br/>
   Je construis des projets concrets : LLM, data et automatisation, du prototype à la mise en production.<br/>
   <b>Je recherche une alternance en ingénierie IA pour 2027.</b>
 </p>
